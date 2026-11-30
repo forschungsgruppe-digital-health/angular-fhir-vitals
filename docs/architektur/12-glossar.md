@@ -69,6 +69,7 @@ Teil der [Architektur von fhir-vitals](README.md).
 | Zeilenende | das unsichtbare Zeichen am Ende jeder Zeile einer Textdatei. Linux und macOS nutzen LF (Line Feed). Windows nutzt CRLF (Carriage Return und Line Feed). |
 | Umgebungsvariable | ein benannter Wert, den das Betriebssystem oder das Terminal an jedes gestartete Programm weitergibt, etwa `CHROME_BIN` für Karma |
 | Basis-Image | das fertige Image, auf dem ein eigenes Image aufbaut. In `.devcontainer/Dockerfile` nennt die Zeile `FROM` das Basis-Image. |
+| Build-Cache | die Zwischenergebnisse, die Docker beim Bauen eines Images speichert. Docker nutzt das Ergebnis eines Schritts im Dockerfile wieder, wenn sich dieser Schritt und alle Schritte davor nicht geändert haben. |
 | root | der Administrator eines Linux-Systems mit allen Rechten |
 | Node.js | eine Laufzeitumgebung für JavaScript außerhalb des Browsers. Sie führt die Angular CLI, den Build und die Tests aus. |
 | npm | der Paketmanager von Node.js. Er installiert Pakete aus der npm-Registry in den Ordner `node_modules`. |
